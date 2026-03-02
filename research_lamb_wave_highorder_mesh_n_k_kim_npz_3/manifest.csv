@@ -1,0 +1,7 @@
+N,K,KIM,dt,runtime_wall_s,runtime_wall_over_dt,out_npz
+8,1,0,1.4084507042253520e-03,2.46327620,1.15646770e-02,w:\Base\Research\TrySEMGPU\sandbox\article_dispersion\research_lamb_wave_highorder_mesh_n_k_kim_npz\run_N08_K01_KIM0.npz
+8,1,1,1.4084507042253520e-03,1.84024200,8.63963380e-03,w:\Base\Research\TrySEMGPU\sandbox\article_dispersion\research_lamb_wave_highorder_mesh_n_k_kim_npz\run_N08_K01_KIM1.npz
+4,1,0,7.0588235294117641e-04,2.53318280,5.96043012e-03,w:\Base\Research\TrySEMGPU\sandbox\article_dispersion\research_lamb_wave_highorder_mesh_n_k_kim_npz\run_N04_K01_KIM0.npz
+4,1,1,7.0588235294117641e-04,2.39963990,5.64621153e-03,w:\Base\Research\TrySEMGPU\sandbox\article_dispersion\research_lamb_wave_highorder_mesh_n_k_kim_npz\run_N04_K01_KIM1.npz
+2,1,0,3.5335689045936394e-04,3.56674340,4.20111119e-03,w:\Base\Research\TrySEMGPU\sandbox\article_dispersion\research_lamb_wave_highorder_mesh_n_k_kim_npz\run_N02_K01_KIM0.npz
+2,1,1,3.5335689045936394e-04,3.54524760,4.17579223e-03,w:\Base\Research\TrySEMGPU\sandbox\article_dispersion\research_lamb_wave_highorder_mesh_n_k_kim_npz\run_N02_K01_KIM1.npz
